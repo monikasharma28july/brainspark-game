@@ -1,0 +1,14 @@
+{
+  "appId": "com.brainspark.logicgyan",
+  "appName": "BrainSpark",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#FFF9F0"
+    }
+  }
+}
